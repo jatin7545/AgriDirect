@@ -1,0 +1,6 @@
+{
+  "name": "AgriDirect - Direct Agricultural Marketplace",
+  "description": "B2B direct agricultural marketplace connecting Indian farmers and buyers for bulk requirements, advance bookings, farmer offers, and produce trade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
